@@ -2,19 +2,25 @@
 
 **Spartan Maritime**
 
+## Congratulations, and welcome! 🎉
+
+If we sent you this link, you've been selected for the next stage, and we're excited to see what you can do.
+
+Ships are always broadcasting where they are and where they're heading. Hidden in those signals are answers that nobody has fully worked out yet. That's where you come in. There's no single right answer here, so bring your curiosity, your scepticism and your own ideas, and enjoy it.
+
 ## About this assessment
 
 Take one question about ships at sea, answer it with real data, and tell us how far your answer can be trusted. (Ships broadcast their identity, position, course and speed by radio, using AIS, the Automatic Identification System. Learning how it works, and where it misleads you, is part of the task.)
 
 - **Time:** 7 days (168 hours) from when you create your copy of this repository, so you choose when to start. We expect most people to spend 8–10 hours. Please don't spend more than 12.
 - **It all happens online, in writing.** There are no calls or meetings during your week. You work in your own private copy of this repository on GitHub.
-- **You won't finish everything well, and that's deliberate.** Decide what matters most, do that properly, and tell us what you left out and why.
-- **We give you very little on purpose:** no data, no definitions and no thresholds. Finding them, and judging whether to trust them, is part of the work.
-- **AI tools are allowed, except in Part 0.** See "Using AI" below.
+- **You don't have to do everything.** Nobody finishes it all well in this time, and that's deliberate. Choose what matters most, do that properly, and tell us what you left out and why.
+- **You have room to do it your way.** We give you very little on purpose: no data, no definitions and no thresholds. Finding them, and judging whether to trust them, is part of the work.
+- **Use AI tools as much as you like, except in Part 0.** See "Using AI" below.
 
 ## Before you start
 
-- **This assessment is for people who applied for this role.** If we sent you this link, you're in the right place.
+- **This assessment is for people we've invited.** If we sent you this link, you're in the right place.
 - **This role is open to Malaysian citizens only.** Some of our work is for the government with sensitive data, which only Malaysian citizens may handle. We can't sponsor work visas or permits.
 - **You need a GitHub account.** A free one is fine.
 - **Start when you're ready.** You have 7 days from when you start, and the bot tells you your exact deadline. You can read this brief before your week starts. We review work as it arrives and may close the role once it's filled, so earlier is better.
@@ -114,7 +120,7 @@ Everything for this assessment happens on github.com. Please don't send us files
 
 ## What happens next
 
-The last step is a final interview of about an hour with someone from Spartan, by invitation. You walk us through your work, and we ask you to explain and change parts of it.
+First, well done: this is a serious piece of work, and you'll have finished it. If you go through, there's just one more step: a final interview of about an hour with someone from Spartan, by invitation. You walk us through your work, and we ask you to explain and change parts of it. We're looking forward to hearing how you think.
 
 ## What we look for
 
