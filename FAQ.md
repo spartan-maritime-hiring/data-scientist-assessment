@@ -1,0 +1,18 @@
+# Common questions
+
+Questions about the process, with our answers.
+
+**When do my 7 days start?**
+When you create your repository from the template. GitHub records the time.
+
+**Can I fork the template instead?**
+No. Forks of a public repository are public. Use **Use this template** and choose **Private**.
+
+**I've added `spartan-hiring-bot` but nothing has happened.**
+It checks about once an hour, and can be a little late when GitHub is busy. If there's still no welcome issue after a few hours, check that the invitation was sent and that **Issues** is turned on.
+
+**Does the data have to be from Malaysia?**
+No. Use any real data you're allowed to use, and tell us what would be different here.
+
+**Can I ask a question about the technical work?**
+No. Make a sensible assumption, write it down, and note the question you'd ask.
